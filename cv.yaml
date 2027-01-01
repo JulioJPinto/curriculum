@@ -35,6 +35,7 @@ sections:
         role: Product Manager Intern
         location: Lisbon, Portugal
         start: Jul. 2026
+        end: Dec. 2026
         bullets:
           - Led product discovery for Cloudflare Mesh, turning customer research and technical testing into a PRD and onboarding prototype, and built AI agent skills for PRD review and Mesh debugging.
           - Shipped production features to the Cloudflare One dashboard (TypeScript, React) for Cloudflare Mesh, including RHEL and container enrollment flows, and contributed fixes to Mesh routing and Split Tunnel handling.
